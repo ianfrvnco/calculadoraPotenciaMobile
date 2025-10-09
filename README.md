@@ -32,6 +32,7 @@ A Calculadora Potência Mobile tem como objetivo:
 
 ## 📱 Estrutura do Projeto
 
+```
 app/ 
 ├── java/ 
 │ └── br/ulbra/calculadorapotencia/ 
@@ -42,6 +43,7 @@ app/
 │    └── values/ 
 │          └── strings.xml 
 └── AndroidManifest.xml
+```
 
 ---
 
